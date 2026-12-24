@@ -1,0 +1,23 @@
+UMA LUZ DE NATAL
+Código-fonte do cartão digital.
+
+COMO ABRIR
+Abra o arquivo index.html no navegador. Não é necessário instalar
+bibliotecas, Node.js ou executar serviços de backend.
+
+COMO EDITAR
+Abra index.html no VS Code ou em outro editor de texto.
+O arquivo contém HTML, CSS e JavaScript, incluindo a árvore animada
+e a mensagem de Natal. 
+
+COMO HOSPEDAR
+Publique index.html na raiz de uma hospedagem de sites estáticos.
+O projeto não exige uma etapa de build.
+Se desejar utilizar o GitHub Pages, Netlify ou Vercel, os arquivos
+podem ser enviados a um repositório Git ou importados na plataforma.
+
+IMPORTANTE
+O QR Code do cartão físico aponta para o endereço publicado original:
+https://uma-luz-de-natal-2026.viridghost3.chatgpt.site
+Se publicar o site em outro endereço e quiser que o cartão redirecione
+para esse endereço, será necessário gerar um novo QR Code.
